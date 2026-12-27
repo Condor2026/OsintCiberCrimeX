@@ -16,7 +16,6 @@
 [![Code Size](https://img.shields.io/github/languages/code-size/Condor2026/OsintCiberCrimeX)]()
 [![Top Language](https://img.shields.io/github/languages/top/Condor2026/OsintCiberCrimeX)]()
 [![Telegram Channel](https://img.shields.io/badge/telegram-@OsintCiberCrimeX-blue.svg)]()
-[![Downloads](https://img.shields.io/github/downloads/Condor2026/OsintCiberCrimeX/total)]()
 [![Twitter Follow](https://img.shields.io/twitter/follow/Condor2026)]()
 [![Sponsors](https://img.shields.io/github/sponsors/Condor2026)]()
 [![GitHub commits](https://img.shields.io/github/commits-since/Condor2026/OsintCiberCrimeX/latest)]()
