@@ -23,6 +23,10 @@
 [![Imports: isort](https://img.shields.io/badge/%20imports-isort-%2316749b?style=flat&labelColor=ef8336)]()
 
 > ⚠️ **Aviso legal**: herramienta de investigación. Los resultados son coincidencias textuales automáticas y **no implican vinculación ni responsabilidad**. Verifica siempre en la fuente original. Ver [LEGAL.md](LEGAL.md).
+> 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=5000&pause=1000&color=FF0000&center=true&vCenter=true&width=800&lines=Condor2026;OsintCiberCrimeX;Buscador+OSINT+%C2%B7+Crimen+y+cyber;%C3%8Dndice+propio+%C2%B7+Scraping+pasivo;Clasificaci%C3%B3n+Andr%C3%B3meda+%C2%B7+IOCs" alt="Typing animation" />
+</p>
 
 ![TheCondor](image(1).jpg)
 
