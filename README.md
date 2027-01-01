@@ -21,6 +21,19 @@
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)]()
 [![Black](https://img.shields.io/badge/code%20style-black-000000.svg)]()
 [![Imports: isort](https://img.shields.io/badge/%20imports-isort-%2316749b?style=flat&labelColor=ef8336)]()
+[![OSINT Engine](https://img.shields.io/badge/OSINT-Specialized_Engine-00D4FF?style=flat-square)](#)
+[![Own Index](https://img.shields.io/badge/Index-SQLite_Own-8B5CF6?style=flat-square)](#)
+[![Passive Scraping](https://img.shields.io/badge/Scraping-Passive-2E8B57?style=flat-square)](#)
+[![Crime + Cyber](https://img.shields.io/badge/Focus-Crime_%2B_Cyber-FF6B6B?style=flat-square)](#)
+[![Andromeda Style](https://img.shields.io/badge/Classification-Andromeda_Style-FFA500?style=flat-square)](#)
+[![IOC Extraction](https://img.shields.io/badge/IOC-Extraction-FFD700?style=flat-square)](#)
+[![Telegram Channels](https://img.shields.io/badge/Telegram-Channels_OSINT-26A5E4?style=flat-square)](#)
+[![Historical Tracking](https://img.shields.io/badge/History-Persistent_Tracking-9370DB?style=flat-square)](#)
+[![CLI + Web Panel](https://img.shields.io/badge/Interface-CLI_%2B_Web_Panel-4B0082?style=flat-square)](#)
+[![Self-Hosted](https://img.shields.io/badge/Deploy-Self_Hosted-2F4F4F?style=flat-square)](#)
+[![OSINT](https://img.shields.io/badge/OSINT-Crime%20%2B%20Cyber-00D4FF)](#)
+[![Threat Intel](https://img.shields.io/badge/Threat%20Intel-Feed-8B5CF6)](#)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-blue)](#)
 
 > ⚠️ **Aviso legal**: herramienta de investigación. Los resultados son coincidencias textuales automáticas y **no implican vinculación ni responsabilidad**. Verifica siempre en la fuente original. Ver [LEGAL.md](LEGAL.md).
 > 
