@@ -15,7 +15,6 @@
 [![Last Commit](https://img.shields.io/github/last-commit/Condor2026/OsintCiberCrimeX)]()
 [![Code Size](https://img.shields.io/github/languages/code-size/Condor2026/OsintCiberCrimeX)]()
 [![Top Language](https://img.shields.io/github/languages/top/Condor2026/OsintCiberCrimeX)]()
-[![Telegram Channel](https://img.shields.io/badge/telegram-@OsintCiberCrimeX-blue.svg)]()
 [![Twitter Follow](https://img.shields.io/twitter/follow/ClearWhiteNet)]()
 [![Sponsors](https://img.shields.io/github/sponsors/Condor2026)]()
 [![GitHub commits](https://img.shields.io/github/commits-since/Condor2026/OsintCiberCrimeX/latest)]()
